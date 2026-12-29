@@ -1,0 +1,83 @@
+{
+  "name": "interview-prep-skills",
+  "title": "Interview Prep Skills",
+  "headline": "job interview prep: STAR method answers, tell me about yourself, mock interviews, case practice, salary questions and thank-you emails",
+  "description": "Interview prep agent skills: STAR answers, mock interviews, cases",
+  "intro": "Interview Prep Skills is a free, open-source collection of 20 agent skills for job interview preparation: STAR method answers to behavioral questions, \"tell me about yourself\", tough questions like your greatest weakness, mock interviews with honest scores, case interview and market sizing practice, questions to ask the interviewer and thank-you emails. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one interview task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For anyone with an interview coming up, from students and career changers to experienced people stepping into management, and for coaches who want an agent to run practice sessions. You get skills that turn the user's real history into specific stories, tighten answers to the questions people dread, run realistic mock and case interviews with honest scores, plan the days before the interview, and draft thank-you and follow-up messages. The skills never invent experience for the user, and the agent never sends a message or contacts a referee without the user's OK.",
+  "accent": "#1f3b4d",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "interview-prep",
+    "interview-preparation",
+    "job-interview",
+    "interview-questions",
+    "behavioral-interview",
+    "star-method",
+    "mock-interview",
+    "case-interview",
+    "consulting-interview",
+    "market-sizing",
+    "interview-practice",
+    "job-search",
+    "career",
+    "career-change"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I have an interview in three days and don't know where to start.",
+      "skill": "interview-prep-plan"
+    },
+    {
+      "problem": "My answers to \"tell me about a time\" questions ramble and have no point.",
+      "skill": "behavioral-answer-builder"
+    },
+    {
+      "problem": "I freeze when they say \"tell me about yourself\".",
+      "skill": "tell-me-about-yourself"
+    },
+    {
+      "problem": "The recruiter will ask my salary expectations and I don't know what to say.",
+      "skill": "recruiter-screen-prep"
+    },
+    {
+      "problem": "Pretend to be the interviewer and grill me, then tell me honestly how I did.",
+      "skill": "mock-interview-runner"
+    },
+    {
+      "problem": "I have a gap on my resume and I'm worried they'll ask about it.",
+      "skill": "career-gap-explanation"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the STAR method for interview answers?",
+      "a": "STAR stands for situation, task, action and result. It structures an answer to a behavioral question so the listener hears the context briefly, then what you personally did and what came of it. Most of the answer should be the actions and the result."
+    },
+    {
+      "q": "How do I answer \"tell me about yourself\" in an interview?",
+      "a": "Give a 60 to 90 second professional summary: what you do now, two or three past steps that built the skills this role needs, each with one proof point, and why this role is your logical next step. Skip personal history and do not recite your whole resume."
+    },
+    {
+      "q": "How do I answer \"what is your greatest weakness\"?",
+      "a": "Name a real, work-relevant weakness that is not central to the role, say what you do to manage it, and give recent evidence that it is improving. Avoid disguised strengths such as working too hard, which interviewers tend to see through."
+    },
+    {
+      "q": "What questions should I ask at the end of an interview?",
+      "a": "Ask about what you need to decide: what success looks like in the first six months, the biggest problem the new person should solve, how the team settles disagreements, and the next steps in the process. Avoid questions the company website already answers."
+    },
+    {
+      "q": "Should I send a thank-you email after an interview?",
+      "a": "Norms differ by country and industry, but a short, specific note within a day is rarely a mistake. Mention something real from the conversation and keep it brief; it will not rescue a weak interview, but it can leave a good last impression."
+    },
+    {
+      "q": "How do I prepare for a case interview?",
+      "a": "Practise full cases out loud with someone playing the interviewer, and drill the parts separately: clarifying the question, building a structure that fits the problem, doing math aloud and giving a recommendation first. Memorised frameworks applied without thought usually score poorly."
+    }
+  ]
+}

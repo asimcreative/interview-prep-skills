@@ -1,0 +1,21 @@
+{
+  "name": "interview-prep-skills",
+  "description": "Job interview prep: STAR method answers, tell me about yourself, mock interviews, case practice, salary questions and thank-you emails. 20 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/interview-prep-skills/",
+  "repository": "https://github.com/asimcreative/interview-prep-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "interview-prep",
+    "interview-preparation",
+    "job-interview"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "interview-prep-skills",
+  "description": "Job interview prep: STAR method answers, tell me about yourself, mock interviews, case practice, salary questions and thank-you emails. 20 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "interview-prep-skills",
+      "source": "./",
+      "description": "Job interview prep: STAR method answers, tell me about yourself, mock interviews, case practice, salary questions and thank-you emails. 20 skills.",
+      "category": "productivity"
+    }
+  ]
+}
